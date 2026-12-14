@@ -18,9 +18,9 @@
     5486,
     5487
   ],
-  "games_updated": 387,
-  "timestamp": "2026-12-13T09:21:59.258901",
+  "games_updated": 3403,
+  "timestamp": "2026-12-14T09:51:20.305390",
   "reason": "new_games_fetched",
   "trigger": "comprehensive_data_update",
-  "description": "Found 387 new/updated games from Highlightly - retraining all models to capture latest data"
+  "description": "Found 3403 new/updated games from Highlightly - retraining all models to capture latest data"
 }
